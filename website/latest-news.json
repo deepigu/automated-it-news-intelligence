@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-27",
-  "generated_at": "2026-11-27T16:58:36.875207-05:00",
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T15:56:26.243767-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
@@ -10,7 +10,7 @@
       "url": "https://www.theregister.com/off-prem/2026/11/27/aws-adds-virtual-iphones-to-its-cloud/5312457",
       "source": "The Register",
       "published": "2026-11-27T05:13:32+00:00",
-      "score": 23.0
+      "score": 20.0
     },
     {
       "title": "Rackspace pulls plug on Spot cloud service after security breach",
@@ -26,15 +26,15 @@
       "url": "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120",
       "source": "The Register",
       "published": "2026-11-27T11:32:00+00:00",
-      "score": 17.0
+      "score": 14.0
     },
     {
-      "title": "Show HN: I restored Palm's last device, and brought its OS to other platforms",
-      "summary": "webOS Community Edition 3.2.0 is the first OTA Update for Palm/HP's TouchPad, modernizing a 15-year old device. Lunacy is its sibling: the webOS experience, and apps, on Android. Luna DE is a developer tool that brings the webOS app contract to Mac, Windows and Linux as a SDK-compatible Electron app. Comments URL: https://news.ycombinator.com/item?id=50667452 Points: 53 # Comments: 18",
-      "url": "https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/",
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "summary": "Article URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 544 # Comments: 148",
+      "url": "https://unkernel.dev",
       "source": "Hacker News",
-      "published": "2026-11-27T14:37:02+00:00",
-      "score": 14.0
+      "published": "2026-11-28T03:19:20+00:00",
+      "score": 13.0
     },
     {
       "title": "Microsoft's NTLM security changes trip up third-party logins",
@@ -42,7 +42,7 @@
       "url": "https://www.theregister.com/security/2026/11/25/microsofts-ntlm-security-changes-trip-up-third-party-logins/5312085",
       "source": "The Register",
       "published": "2026-11-25T17:01:00+00:00",
-      "score": 14.0
+      "score": 12.0
     }
   ]
 }
