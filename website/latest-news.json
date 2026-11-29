@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T15:56:26.243767-05:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:19:01.992794-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
@@ -18,7 +18,7 @@
       "url": "https://www.theregister.com/cyber-crime/2026/11/26/rackspace-pulls-plug-on-spot-cloud-service-after-security-breach/5312352",
       "source": "The Register",
       "published": "2026-11-26T14:45:00+00:00",
-      "score": 18.0
+      "score": 16.0
     },
     {
       "title": "Europe's AI sovereignty push: Lots of cloud, not much silver lining",
@@ -29,20 +29,20 @@
       "score": 14.0
     },
     {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "summary": "Article URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 544 # Comments: 148",
-      "url": "https://unkernel.dev",
-      "source": "Hacker News",
-      "published": "2026-11-28T03:19:20+00:00",
-      "score": 13.0
+      "title": "British social security system techies yank services offline following 'cyber incident'",
+      "summary": "Pensioners assured their funds will arrive as normal",
+      "url": "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522",
+      "source": "The Register",
+      "published": "2026-11-27T10:01:00+00:00",
+      "score": 10.0
     },
     {
-      "title": "Microsoft's NTLM security changes trip up third-party logins",
-      "summary": "It's not our fault if you've implemented it wrong",
-      "url": "https://www.theregister.com/security/2026/11/25/microsofts-ntlm-security-changes-trip-up-third-party-logins/5312085",
-      "source": "The Register",
-      "published": "2026-11-25T17:01:00+00:00",
-      "score": 12.0
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 540 # Comments: 275",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source": "Hacker News",
+      "published": "2026-11-29T10:46:31+00:00",
+      "score": 9.0
     }
   ]
 }
