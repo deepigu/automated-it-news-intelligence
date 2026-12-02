@@ -1,48 +1,48 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T22:53:59.328325-05:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T06:49:46.567234-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "source": "Ars Technica",
-      "published": "2026-11-30T20:13:36+00:00",
+      "title": "Faced with AI agent quack-up, AWS embraces Duck",
+      "summary": "Cloud biz picks DuckDB as its universal analytics SQL engine",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
+      "source": "The Register",
+      "published": "2026-12-01T18:03:35+00:00",
+      "score": 23.0
+    },
+    {
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "summary": "Article URL: https://astral.sh/blog/ty-1.0 Comments URL: https://news.ycombinator.com/item?id=50717444 Points: 613 # Comments: 140",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "source": "Hacker News",
+      "published": "2026-12-01T16:55:20+00:00",
+      "score": 17.0
+    },
+    {
+      "title": "AWS gives itself kick in the PaaS by adding agents for easier deployments",
+      "summary": "Cloud giant admits you need help to get apps running so turns up the volume for the Amplify service",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-paas-by-adding-agents-for-easier-deployments/5313574",
+      "source": "The Register",
+      "published": "2026-12-01T05:51:17+00:00",
+      "score": 16.0
+    },
+    {
+      "title": "AWS presents a new way to rein in rogue agents",
+      "summary": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+      "source": "The Register",
+      "published": "2026-12-01T16:30:00+00:00",
       "score": 15.0
     },
     {
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "summary": "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 151 # Comments: 58",
-      "url": "https://usb2shell.com/",
-      "source": "Hacker News",
-      "published": "2026-11-30T21:26:04+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
-      "summary": "Suspected banking malware masquerades as a security product, too",
-      "url": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
+      "title": "AI won't kill open source. It'll just work the maintainers into the ground",
+      "summary": "What do we need? Fewer bad bug reports, lots more money, lots more fixes, and lots more help",
+      "url": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
       "source": "The Register",
-      "published": "2026-11-30T20:32:07+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-      "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 109 # Comments: 46",
-      "url": "https://devicedaw.github.io/",
-      "source": "Hacker News",
-      "published": "2026-11-30T19:18:14+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "Europe's AI sovereignty push: Lots of cloud, not much silver lining",
-      "summary": "Datacenter spending is booming but the models, the chips, and the clout all live in US and Asia",
-      "url": "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120",
-      "source": "The Register",
-      "published": "2026-11-27T11:32:00+00:00",
-      "score": 12.0
+      "published": "2026-12-01T10:15:00+00:00",
+      "score": 14.0
     }
   ]
 }
