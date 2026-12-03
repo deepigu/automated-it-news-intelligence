@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T06:49:46.567234-05:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T10:53:30.939291-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "Faced with AI agent quack-up, AWS embraces Duck",
-      "summary": "Cloud biz picks DuckDB as its universal analytics SQL engine",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
+      "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
+      "summary": "Kibitizing with Claude doesn't mean you have to surrender your crown jewels",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
       "source": "The Register",
-      "published": "2026-12-01T18:03:35+00:00",
-      "score": 23.0
+      "published": "2026-12-02T18:41:14+00:00",
+      "score": 19.0
     },
     {
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "summary": "Article URL: https://astral.sh/blog/ty-1.0 Comments URL: https://news.ycombinator.com/item?id=50717444 Points: 613 # Comments: 140",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "source": "Hacker News",
-      "published": "2026-12-01T16:55:20+00:00",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-03T14:55:41+00:00",
       "score": 17.0
     },
     {
-      "title": "AWS gives itself kick in the PaaS by adding agents for easier deployments",
-      "summary": "Cloud giant admits you need help to get apps running so turns up the volume for the Amplify service",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-paas-by-adding-agents-for-easier-deployments/5313574",
+      "title": "UK social security system restores Universal Credit, but cyberattack recovery drags on",
+      "summary": "Brits regain access to online accounts as Whitehall probes suspected AI-assisted attack",
+      "url": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203",
       "source": "The Register",
-      "published": "2026-12-01T05:51:17+00:00",
-      "score": 16.0
-    },
-    {
-      "title": "AWS presents a new way to rein in rogue agents",
-      "summary": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
-      "source": "The Register",
-      "published": "2026-12-01T16:30:00+00:00",
+      "published": "2026-12-03T11:46:00+00:00",
       "score": 15.0
     },
     {
-      "title": "AI won't kill open source. It'll just work the maintainers into the ground",
-      "summary": "What do we need? Fewer bad bug reports, lots more money, lots more fixes, and lots more help",
-      "url": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
+      "title": "Cyber security and quantum warning - how worried should we be?",
+      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-03T12:48:28+00:00",
+      "score": 13.0
+    },
+    {
+      "title": "UK government promises British suppliers a bigger slice of cloud spending",
+      "summary": "Centralized purchasing returns for another outing, with US giants still dominating",
+      "url": "https://www.theregister.com/public-sector/2026/12/03/uk-government-promises-british-suppliers-a-bigger-slice-of-cloud-spending/5314016",
       "source": "The Register",
-      "published": "2026-12-01T10:15:00+00:00",
-      "score": 14.0
+      "published": "2026-12-03T10:15:00+00:00",
+      "score": 13.0
     }
   ]
 }
