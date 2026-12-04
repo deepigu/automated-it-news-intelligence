@@ -1,16 +1,40 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T10:53:30.939291-05:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:29:41.256116-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
-      "summary": "Kibitizing with Claude doesn't mean you have to surrender your crown jewels",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
+      "title": "AWS European Sovereign Cloud: architecture, assurance, and compliance",
+      "summary": "PARTNER CONTENT: How to evaluate sovereign cloud infrastructure beyond certifications",
+      "url": "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386",
       "source": "The Register",
-      "published": "2026-12-02T18:41:14+00:00",
-      "score": 19.0
+      "published": "2026-12-04T09:00:00+00:00",
+      "score": 23.0
+    },
+    {
+      "title": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
+      "summary": "Joins growing list of megacorps including Uber, Walmart, and others learning about tokenomics",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
+      "source": "The Register",
+      "published": "2026-12-04T09:30:00+00:00",
+      "score": 17.0
+    },
+    {
+      "title": "AWS gives AI coding agents their own PostgreSQL playgrounds",
+      "summary": "Aurora previews add isolated test branches alongside managed replication into Iceberg tables for analytics",
+      "url": "https://www.theregister.com/databases/2026/12/03/aws-gives-ai-coding-agents-their-own-postgresql-playgrounds/5314246",
+      "source": "The Register",
+      "published": "2026-12-03T18:48:00+00:00",
+      "score": 16.0
+    },
+    {
+      "title": "Block exec vetted tech fellows by giving them a bunch of AI tokens and telling them to go to town",
+      "summary": "Ex-Block VP tells AWS re:Invent why she ditched résumés and conventional coding tests",
+      "url": "https://www.theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426",
+      "source": "The Register",
+      "published": "2026-12-03T21:55:37+00:00",
+      "score": 14.0
     },
     {
       "title": "Tech companies issue urgent call for advanced security over AI threat",
@@ -18,31 +42,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "published": "2026-12-03T14:55:41+00:00",
-      "score": 17.0
-    },
-    {
-      "title": "UK social security system restores Universal Credit, but cyberattack recovery drags on",
-      "summary": "Brits regain access to online accounts as Whitehall probes suspected AI-assisted attack",
-      "url": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203",
-      "source": "The Register",
-      "published": "2026-12-03T11:46:00+00:00",
-      "score": 15.0
-    },
-    {
-      "title": "Cyber security and quantum warning - how worried should we be?",
-      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-03T12:48:28+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "UK government promises British suppliers a bigger slice of cloud spending",
-      "summary": "Centralized purchasing returns for another outing, with US giants still dominating",
-      "url": "https://www.theregister.com/public-sector/2026/12/03/uk-government-promises-british-suppliers-a-bigger-slice-of-cloud-spending/5314016",
-      "source": "The Register",
-      "published": "2026-12-03T10:15:00+00:00",
-      "score": 13.0
+      "score": 14.0
     }
   ]
 }
