@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T16:29:41.256116-05:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:18:07.993942-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
@@ -10,15 +10,7 @@
       "url": "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386",
       "source": "The Register",
       "published": "2026-12-04T09:00:00+00:00",
-      "score": 23.0
-    },
-    {
-      "title": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
-      "summary": "Joins growing list of megacorps including Uber, Walmart, and others learning about tokenomics",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
-      "source": "The Register",
-      "published": "2026-12-04T09:30:00+00:00",
-      "score": 17.0
+      "score": 20.0
     },
     {
       "title": "AWS gives AI coding agents their own PostgreSQL playgrounds",
@@ -29,20 +21,28 @@
       "score": 16.0
     },
     {
-      "title": "Block exec vetted tech fellows by giving them a bunch of AI tokens and telling them to go to town",
-      "summary": "Ex-Block VP tells AWS re:Invent why she ditched résumés and conventional coding tests",
-      "url": "https://www.theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "summary": "Article URL: https://kidger.site/thoughts/just-know-stuff/ Comments URL: https://news.ycombinator.com/item?id=50773386 Points: 69 # Comments: 24",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "source": "Hacker News",
+      "published": "2026-12-05T13:36:57+00:00",
+      "score": 15.0
+    },
+    {
+      "title": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
+      "summary": "Joins growing list of megacorps including Uber, Walmart, and others learning about tokenomics",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
       "source": "The Register",
-      "published": "2026-12-03T21:55:37+00:00",
+      "published": "2026-12-04T09:30:00+00:00",
       "score": 14.0
     },
     {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-03T14:55:41+00:00",
-      "score": 14.0
+      "title": "Attackers batter open source medical record system a day after bugs disclosed",
+      "summary": "If you use OpenEMR, update to the latest fixed version ASAP",
+      "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+      "source": "The Register",
+      "published": "2026-12-04T21:50:23+00:00",
+      "score": 13.0
     }
   ]
 }
