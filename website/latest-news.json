@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T16:18:54.523430-05:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:59:33.276315-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "AWS European Sovereign Cloud: architecture, assurance, and compliance",
-      "summary": "PARTNER CONTENT: How to evaluate sovereign cloud infrastructure beyond certifications",
-      "url": "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386",
-      "source": "The Register",
-      "published": "2026-12-04T09:00:00+00:00",
-      "score": 20.0
-    },
-    {
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 66 # Comments: 22",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 171 # Comments: 47",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
       "source": "Hacker News",
-      "published": "2026-12-06T17:08:35+00:00",
+      "published": "2026-12-07T21:20:41+00:00",
       "score": 17.0
     },
     {
-      "title": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
-      "summary": "Joins growing list of megacorps including Uber, Walmart, and others learning about tokenomics",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
+      "title": "Google doubles API prices for Gemini coding models",
+      "summary": "Carbon and Argon launch discounts expire, with Flash users facing the same jump in January",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
       "source": "The Register",
-      "published": "2026-12-04T09:30:00+00:00",
-      "score": 14.0
+      "published": "2026-12-07T15:31:00+00:00",
+      "score": 17.0
     },
     {
-      "title": "AWS gives AI coding agents their own PostgreSQL playgrounds",
-      "summary": "Aurora previews add isolated test branches alongside managed replication into Iceberg tables for analytics",
-      "url": "https://www.theregister.com/databases/2026/12/03/aws-gives-ai-coding-agents-their-own-postgresql-playgrounds/5314246",
-      "source": "The Register",
-      "published": "2026-12-03T18:48:00+00:00",
-      "score": 14.0
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/ Comments URL: https://news.ycombinator.com/item?id=50796259 Points: 182 # Comments: 64",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "Hacker News",
+      "published": "2026-12-07T15:19:41+00:00",
+      "score": 17.0
     },
     {
-      "title": "Block exec vetted tech fellows by giving them a bunch of AI tokens and telling them to go to town",
-      "summary": "Ex-Block VP tells AWS re:Invent why she ditched résumés and conventional coding tests",
-      "url": "https://www.theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-07T10:47:52+00:00",
+      "score": 17.0
+    },
+    {
+      "title": "Hardware shortages saw Docusign shift 300TB from on-prem to the cloud",
+      "summary": "Microsoft built it a custom Azure SQL Server SKU that couldn’t initially cope",
+      "url": "https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896",
       "source": "The Register",
-      "published": "2026-12-03T21:55:37+00:00",
-      "score": 11.0
+      "published": "2026-12-07T05:50:29+00:00",
+      "score": 15.0
     }
   ]
 }
