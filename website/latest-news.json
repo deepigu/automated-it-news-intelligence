@@ -1,16 +1,32 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T21:59:33.276315-05:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:07:42.025346-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 171 # Comments: 47",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "source": "Hacker News",
-      "published": "2026-12-07T21:20:41+00:00",
+      "title": "Brussels slaps AWS and Azure with cloud gatekeeper status",
+      "summary": "Hyperscalers given six months to comply with Digital Markets Act as EU takes aim at vendor lock-in",
+      "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
+      "source": "The Register",
+      "published": "2026-12-08T14:00:00+00:00",
+      "score": 23.0
+    },
+    {
+      "title": "Alpine Linux gives the all clear for AI-assisted code",
+      "summary": "New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban",
+      "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100",
+      "source": "The Register",
+      "published": "2026-12-08T12:29:00+00:00",
       "score": 17.0
+    },
+    {
+      "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+      "summary": "Security biz insists customer data is safe, but questions remain over blanket license revocation",
+      "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+      "source": "The Register",
+      "published": "2026-12-08T16:46:00+00:00",
+      "score": 15.0
     },
     {
       "title": "Google doubles API prices for Gemini coding models",
@@ -18,15 +34,7 @@
       "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
       "source": "The Register",
       "published": "2026-12-07T15:31:00+00:00",
-      "score": 17.0
-    },
-    {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "summary": "Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/ Comments URL: https://news.ycombinator.com/item?id=50796259 Points: 182 # Comments: 64",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "source": "Hacker News",
-      "published": "2026-12-07T15:19:41+00:00",
-      "score": 17.0
+      "score": 14.0
     },
     {
       "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
@@ -34,15 +42,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "published": "2026-12-07T10:47:52+00:00",
-      "score": 17.0
-    },
-    {
-      "title": "Hardware shortages saw Docusign shift 300TB from on-prem to the cloud",
-      "summary": "Microsoft built it a custom Azure SQL Server SKU that couldn’t initially cope",
-      "url": "https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896",
-      "source": "The Register",
-      "published": "2026-12-07T05:50:29+00:00",
-      "score": 15.0
+      "score": 14.0
     }
   ]
 }
