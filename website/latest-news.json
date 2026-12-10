@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T19:07:42.025346-05:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T23:11:28.442124-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "Brussels slaps AWS and Azure with cloud gatekeeper status",
-      "summary": "Hyperscalers given six months to comply with Digital Markets Act as EU takes aim at vendor lock-in",
-      "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
-      "source": "The Register",
-      "published": "2026-12-08T14:00:00+00:00",
-      "score": 23.0
-    },
-    {
-      "title": "Alpine Linux gives the all clear for AI-assisted code",
-      "summary": "New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban",
-      "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100",
-      "source": "The Register",
-      "published": "2026-12-08T12:29:00+00:00",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-09T13:08:04+00:00",
       "score": 17.0
     },
     {
-      "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
-      "summary": "Security biz insists customer data is safe, but questions remain over blanket license revocation",
-      "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
-      "source": "The Register",
-      "published": "2026-12-08T16:46:00+00:00",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-09T19:05:08+00:00",
       "score": 15.0
     },
     {
-      "title": "Google doubles API prices for Gemini coding models",
-      "summary": "Carbon and Argon launch discounts expire, with Flash users facing the same jump in January",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+      "title": "From space, cloud computing looks like cloud polluting",
+      "summary": "MIT researchers use NASA kit to spot emissions from SpaceX's datacenter power plant - and it's ugly",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/09/from-space-cloud-computing-looks-like-cloud-polluting/5315712",
       "source": "The Register",
-      "published": "2026-12-07T15:31:00+00:00",
-      "score": 14.0
+      "published": "2026-12-09T22:45:13+00:00",
+      "score": 13.0
     },
     {
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-07T10:47:52+00:00",
-      "score": 14.0
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 278 # Comments: 149",
+      "url": "https://olo-desktop.com/",
+      "source": "Hacker News",
+      "published": "2026-12-09T21:29:44+00:00",
+      "score": 13.0
+    },
+    {
+      "title": "OpenWrt shrinks security support window, citing its small and part-time team",
+      "summary": "This is not great news, given the open-source router OS is widely used by commercial vendors",
+      "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
+      "source": "The Register",
+      "published": "2026-12-09T06:17:35+00:00",
+      "score": 13.0
     }
   ]
 }
