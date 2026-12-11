@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T23:11:28.442124-05:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T01:37:36.767222-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-09T13:08:04+00:00",
+      "title": "Is your son an open source AI hacker?",
+      "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 130 # Comments: 21",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "source": "Hacker News",
+      "published": "2026-12-11T05:00:21+00:00",
+      "score": 21.0
+    },
+    {
+      "title": "Developer gives vintage Sun workstation a reason to boot again",
+      "summary": "AI-assisted drivers bring accelerated graphics, easier Debian installation, and a BeOS-inspired desktop",
+      "url": "https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597",
+      "source": "The Register",
+      "published": "2026-12-10T11:28:00+00:00",
       "score": 17.0
     },
     {
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-09T19:05:08+00:00",
-      "score": 15.0
-    },
-    {
-      "title": "From space, cloud computing looks like cloud polluting",
-      "summary": "MIT researchers use NASA kit to spot emissions from SpaceX's datacenter power plant - and it's ugly",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/09/from-space-cloud-computing-looks-like-cloud-polluting/5315712",
+      "title": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
+      "summary": "Hackpocalypse when?",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
       "source": "The Register",
-      "published": "2026-12-09T22:45:13+00:00",
-      "score": 13.0
+      "published": "2026-12-10T08:27:00+00:00",
+      "score": 17.0
     },
     {
-      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-      "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 278 # Comments: 149",
-      "url": "https://olo-desktop.com/",
+      "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
+      "summary": "Article URL: https://seg6.space/underlay/ Comments URL: https://news.ycombinator.com/item?id=50848651 Points: 19 # Comments: 5",
+      "url": "https://seg6.space/underlay/",
       "source": "Hacker News",
-      "published": "2026-12-09T21:29:44+00:00",
+      "published": "2026-12-11T04:39:47+00:00",
       "score": 13.0
     },
     {
-      "title": "OpenWrt shrinks security support window, citing its small and part-time team",
-      "summary": "This is not great news, given the open-source router OS is widely used by commercial vendors",
-      "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
+      "title": "Nvidia won’t sell GPUs to ‘regional cloud providers’ - will ship entire systems it owns instead",
+      "summary": "With survelliance of workloads and users built in, from the sound of fresh Jensen Huang testimony",
+      "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995",
       "source": "The Register",
-      "published": "2026-12-09T06:17:35+00:00",
+      "published": "2026-12-11T03:57:07+00:00",
       "score": 13.0
     }
   ]
