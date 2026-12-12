@@ -1,16 +1,40 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T01:37:36.767222-05:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:34:35.121280-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "Is your son an open source AI hacker?",
-      "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 130 # Comments: 21",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 41 # Comments: 15",
+      "url": "https://eraofai.org/",
       "source": "Hacker News",
-      "published": "2026-12-11T05:00:21+00:00",
-      "score": 21.0
+      "published": "2026-12-12T01:34:36+00:00",
+      "score": 19.0
+    },
+    {
+      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
+      "summary": "A rounding error for Microsoft. A big deal for open source developers",
+      "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+      "source": "The Register",
+      "published": "2026-12-11T17:15:00+00:00",
+      "score": 15.0
+    },
+    {
+      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
+      "summary": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
+      "source": "The Register",
+      "published": "2026-12-11T16:00:00+00:00",
+      "score": 15.0
+    },
+    {
+      "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
+      "summary": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
+      "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+      "source": "The Register",
+      "published": "2026-12-11T15:48:14+00:00",
+      "score": 15.0
     },
     {
       "title": "Developer gives vintage Sun workstation a reason to boot again",
@@ -18,31 +42,7 @@
       "url": "https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597",
       "source": "The Register",
       "published": "2026-12-10T11:28:00+00:00",
-      "score": 17.0
-    },
-    {
-      "title": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
-      "summary": "Hackpocalypse when?",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
-      "source": "The Register",
-      "published": "2026-12-10T08:27:00+00:00",
-      "score": 17.0
-    },
-    {
-      "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
-      "summary": "Article URL: https://seg6.space/underlay/ Comments URL: https://news.ycombinator.com/item?id=50848651 Points: 19 # Comments: 5",
-      "url": "https://seg6.space/underlay/",
-      "source": "Hacker News",
-      "published": "2026-12-11T04:39:47+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "Nvidia won’t sell GPUs to ‘regional cloud providers’ - will ship entire systems it owns instead",
-      "summary": "With survelliance of workloads and users built in, from the sound of fresh Jensen Huang testimony",
-      "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995",
-      "source": "The Register",
-      "published": "2026-12-11T03:57:07+00:00",
-      "score": 13.0
+      "score": 14.0
     }
   ]
 }
