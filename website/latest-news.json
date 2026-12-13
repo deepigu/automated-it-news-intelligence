@@ -1,41 +1,9 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:34:35.121280-05:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:14:15.638784-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
-    {
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 41 # Comments: 15",
-      "url": "https://eraofai.org/",
-      "source": "Hacker News",
-      "published": "2026-12-12T01:34:36+00:00",
-      "score": 19.0
-    },
-    {
-      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
-      "summary": "A rounding error for Microsoft. A big deal for open source developers",
-      "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
-      "source": "The Register",
-      "published": "2026-12-11T17:15:00+00:00",
-      "score": 15.0
-    },
-    {
-      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
-      "summary": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
-      "source": "The Register",
-      "published": "2026-12-11T16:00:00+00:00",
-      "score": 15.0
-    },
-    {
-      "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
-      "summary": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
-      "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
-      "source": "The Register",
-      "published": "2026-12-11T15:48:14+00:00",
-      "score": 15.0
-    },
     {
       "title": "Developer gives vintage Sun workstation a reason to boot again",
       "summary": "AI-assisted drivers bring accelerated graphics, easier Debian installation, and a BeOS-inspired desktop",
@@ -43,6 +11,38 @@
       "source": "The Register",
       "published": "2026-12-10T11:28:00+00:00",
       "score": 14.0
+    },
+    {
+      "title": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
+      "summary": "Hackpocalypse when?",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+      "source": "The Register",
+      "published": "2026-12-10T08:27:00+00:00",
+      "score": 14.0
+    },
+    {
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "summary": "Article URL: https://github.com/Pauli1Go/a12z-linux Comments URL: https://news.ycombinator.com/item?id=50869295 Points: 65 # Comments: 10",
+      "url": "https://github.com/Pauli1Go/a12z-linux",
+      "source": "Hacker News",
+      "published": "2026-12-12T20:33:39+00:00",
+      "score": 13.0
+    },
+    {
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "summary": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v... Comments URL: https://news.ycombinator.com/item?id=50867211 Points: 198 # Comments: 142",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "source": "Hacker News",
+      "published": "2026-12-12T17:04:55+00:00",
+      "score": 13.0
+    },
+    {
+      "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
+      "summary": "Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version",
+      "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
+      "source": "The Register",
+      "published": "2026-12-12T08:33:00+00:00",
+      "score": 13.0
     }
   ]
 }
