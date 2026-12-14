@@ -1,48 +1,48 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T00:14:15.638784-05:00",
+  "generated_at": "2026-12-13T23:25:01.788231-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "Developer gives vintage Sun workstation a reason to boot again",
-      "summary": "AI-assisted drivers bring accelerated graphics, easier Debian installation, and a BeOS-inspired desktop",
-      "url": "https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597",
-      "source": "The Register",
-      "published": "2026-12-10T11:28:00+00:00",
-      "score": 14.0
-    },
-    {
-      "title": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
-      "summary": "Hackpocalypse when?",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
-      "source": "The Register",
-      "published": "2026-12-10T08:27:00+00:00",
-      "score": 14.0
-    },
-    {
-      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-      "summary": "Article URL: https://github.com/Pauli1Go/a12z-linux Comments URL: https://news.ycombinator.com/item?id=50869295 Points: 65 # Comments: 10",
-      "url": "https://github.com/Pauli1Go/a12z-linux",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "summary": "Article URL: https://vurt.org/articles/leaving-canonical/ Comments URL: https://news.ycombinator.com/item?id=50882876 Points: 214 # Comments: 43",
+      "url": "https://vurt.org/articles/leaving-canonical/",
       "source": "Hacker News",
-      "published": "2026-12-12T20:33:39+00:00",
-      "score": 13.0
+      "published": "2026-12-13T23:31:19+00:00",
+      "score": 19.0
     },
     {
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "summary": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v... Comments URL: https://news.ycombinator.com/item?id=50867211 Points: 198 # Comments: 142",
-      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "source": "Hacker News",
-      "published": "2026-12-12T17:04:55+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
-      "summary": "Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version",
-      "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
+      "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+      "summary": "Looks like a bad update is the cause rather than an AI-powered cyberattack",
+      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
       "source": "The Register",
-      "published": "2026-12-12T08:33:00+00:00",
+      "published": "2026-12-13T22:22:10+00:00",
+      "score": 19.0
+    },
+    {
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 409 # Comments: 188",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "source": "Hacker News",
+      "published": "2026-12-13T19:39:58+00:00",
       "score": 13.0
+    },
+    {
+      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
+      "summary": "A rounding error for Microsoft. A big deal for open source developers",
+      "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+      "source": "The Register",
+      "published": "2026-12-11T17:15:00+00:00",
+      "score": 12.0
+    },
+    {
+      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
+      "summary": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
+      "source": "The Register",
+      "published": "2026-12-11T16:00:00+00:00",
+      "score": 12.0
     }
   ]
 }
