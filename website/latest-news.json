@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T23:25:01.788231-05:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T05:50:06.338708-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "summary": "Article URL: https://vurt.org/articles/leaving-canonical/ Comments URL: https://news.ycombinator.com/item?id=50882876 Points: 214 # Comments: 43",
-      "url": "https://vurt.org/articles/leaving-canonical/",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "summary": "Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 260 # Comments: 29",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
       "source": "Hacker News",
-      "published": "2026-12-13T23:31:19+00:00",
-      "score": 19.0
+      "published": "2026-12-14T17:30:31+00:00",
+      "score": 17.0
     },
     {
-      "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
-      "summary": "Looks like a bad update is the cause rather than an AI-powered cyberattack",
-      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
-      "source": "The Register",
-      "published": "2026-12-13T22:22:10+00:00",
-      "score": 19.0
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "source": "Ars Technica",
+      "published": "2026-12-14T12:00:59+00:00",
+      "score": 15.0
     },
     {
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 409 # Comments: 188",
-      "url": "https://gravitylinux.org/blog/m4-release/",
+      "title": "I got hacked and now treat local security with more care",
+      "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 314 # Comments: 118",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
       "source": "Hacker News",
-      "published": "2026-12-13T19:39:58+00:00",
+      "published": "2026-12-14T19:14:50+00:00",
       "score": 13.0
     },
     {
-      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
-      "summary": "A rounding error for Microsoft. A big deal for open source developers",
-      "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+      "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
+      "summary": "Redmond would like you to upgrade, but paid security updates are available for up to three years for eligible systems",
+      "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
       "source": "The Register",
-      "published": "2026-12-11T17:15:00+00:00",
-      "score": 12.0
+      "published": "2026-12-14T18:10:00+00:00",
+      "score": 13.0
     },
     {
-      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
-      "summary": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
-      "source": "The Register",
-      "published": "2026-12-11T16:00:00+00:00",
-      "score": 12.0
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-14T15:57:56+00:00",
+      "score": 13.0
     }
   ]
 }
