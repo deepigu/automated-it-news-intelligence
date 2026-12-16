@@ -1,24 +1,24 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T01:34:47.545398-05:00",
+  "generated_at": "2026-12-16T16:46:18.560615-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
+    {
+      "title": "Security through obscurity is over: All software must now be open source",
+      "summary": "Until we adopt radical transparency, the security beatings will continue",
+      "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+      "source": "The Register",
+      "published": "2026-12-16T08:32:00+00:00",
+      "score": 27.0
+    },
     {
       "title": "The pundits are wrong – this year's AWS re:Invent was one of the best",
       "summary": "The ultra-mega cloud conference is a confusing multiheaded hydra, but this year had something for everyone",
       "url": "https://www.theregister.com/paas-and-iaas/2026/12/15/the-pundits-are-wrong-this-years-aws-reinvent-was-one-of-the-best/5316559",
       "source": "The Register",
       "published": "2026-12-15T11:15:00+00:00",
-      "score": 19.0
-    },
-    {
-      "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
-      "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
-      "source": "The Register",
-      "published": "2026-12-15T18:38:00+00:00",
-      "score": 17.0
+      "score": 16.0
     },
     {
       "title": "'Deepfake' among 100 new AI terms developed for BSL users",
@@ -29,19 +29,19 @@
       "score": 14.0
     },
     {
-      "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
-      "summary": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
-      "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+      "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
+      "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
       "source": "The Register",
-      "published": "2026-12-16T03:50:45+00:00",
-      "score": 13.0
+      "published": "2026-12-15T18:38:00+00:00",
+      "score": 14.0
     },
     {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 634 # Comments: 239",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "source": "Hacker News",
-      "published": "2026-12-16T00:36:57+00:00",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-16T21:15:58+00:00",
       "score": 13.0
     }
   ]
