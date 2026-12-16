@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T05:50:06.338708-05:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T01:34:47.545398-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "summary": "Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 260 # Comments: 29",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "source": "Hacker News",
-      "published": "2026-12-14T17:30:31+00:00",
+      "title": "The pundits are wrong – this year's AWS re:Invent was one of the best",
+      "summary": "The ultra-mega cloud conference is a confusing multiheaded hydra, but this year had something for everyone",
+      "url": "https://www.theregister.com/paas-and-iaas/2026/12/15/the-pundits-are-wrong-this-years-aws-reinvent-was-one-of-the-best/5316559",
+      "source": "The Register",
+      "published": "2026-12-15T11:15:00+00:00",
+      "score": 19.0
+    },
+    {
+      "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
+      "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+      "source": "The Register",
+      "published": "2026-12-15T18:38:00+00:00",
       "score": 17.0
     },
     {
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "source": "Ars Technica",
-      "published": "2026-12-14T12:00:59+00:00",
-      "score": 15.0
-    },
-    {
-      "title": "I got hacked and now treat local security with more care",
-      "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 314 # Comments: 118",
-      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-      "source": "Hacker News",
-      "published": "2026-12-14T19:14:50+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
-      "summary": "Redmond would like you to upgrade, but paid security updates are available for up to three years for eligible systems",
-      "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
-      "source": "The Register",
-      "published": "2026-12-14T18:10:00+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
-      "published": "2026-12-14T15:57:56+00:00",
+      "published": "2026-12-16T06:21:05+00:00",
+      "score": 14.0
+    },
+    {
+      "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+      "summary": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
+      "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+      "source": "The Register",
+      "published": "2026-12-16T03:50:45+00:00",
+      "score": 13.0
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "summary": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 634 # Comments: 239",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "source": "Hacker News",
+      "published": "2026-12-16T00:36:57+00:00",
       "score": 13.0
     }
   ]
