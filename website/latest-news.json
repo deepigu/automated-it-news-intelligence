@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T16:46:18.560615-05:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T13:27:44.037004-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
@@ -10,38 +10,38 @@
       "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
       "source": "The Register",
       "published": "2026-12-16T08:32:00+00:00",
-      "score": 27.0
+      "score": 24.0
     },
     {
-      "title": "The pundits are wrong – this year's AWS re:Invent was one of the best",
-      "summary": "The ultra-mega cloud conference is a confusing multiheaded hydra, but this year had something for everyone",
-      "url": "https://www.theregister.com/paas-and-iaas/2026/12/15/the-pundits-are-wrong-this-years-aws-reinvent-was-one-of-the-best/5316559",
+      "title": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
+      "summary": "SPONSORED FEATURE: Most organizations aren't short of AI ambition. The challenge is to get AI out of the lab and into the business.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786",
       "source": "The Register",
-      "published": "2026-12-15T11:15:00+00:00",
-      "score": 16.0
+      "published": "2026-12-17T16:00:00+00:00",
+      "score": 13.0
     },
     {
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-16T06:21:05+00:00",
-      "score": 14.0
+      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+      "summary": "Article URL: https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/ Comments URL: https://news.ycombinator.com/item?id=50936494 Points: 155 # Comments: 16",
+      "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+      "source": "Hacker News",
+      "published": "2026-12-17T14:45:10+00:00",
+      "score": 13.0
     },
     {
-      "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
-      "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+      "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+      "summary": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
+      "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
       "source": "The Register",
-      "published": "2026-12-15T18:38:00+00:00",
-      "score": 14.0
+      "published": "2026-12-17T11:43:00+00:00",
+      "score": 13.0
     },
     {
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
-      "published": "2026-12-16T21:15:58+00:00",
+      "published": "2026-12-17T03:28:01+00:00",
       "score": 13.0
     }
   ]
