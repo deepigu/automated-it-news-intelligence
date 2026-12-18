@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T13:27:44.037004-05:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T13:08:37.406116-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "Security through obscurity is over: All software must now be open source",
-      "summary": "Until we adopt radical transparency, the security beatings will continue",
-      "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
       "source": "The Register",
-      "published": "2026-12-16T08:32:00+00:00",
-      "score": 24.0
+      "published": "2026-12-18T14:27:00+00:00",
+      "score": 20.0
     },
     {
-      "title": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
-      "summary": "SPONSORED FEATURE: Most organizations aren't short of AI ambition. The challenge is to get AI out of the lab and into the business.",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786",
+      "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+      "summary": "SPONSORED EXPLAINER: More threats, unified protection",
+      "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
       "source": "The Register",
-      "published": "2026-12-17T16:00:00+00:00",
+      "published": "2026-12-18T00:01:00+00:00",
+      "score": 15.0
+    },
+    {
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "source": "Ars Technica",
+      "published": "2026-12-17T19:18:22+00:00",
+      "score": 15.0
+    },
+    {
+      "title": "EFF asks Google to make AI Overviews optional for everyone, not just kids",
+      "summary": "Oh, so schoolchildren will get an off switch, but what about the rest of us?",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/eff-asks-google-to-make-ai-overviews-optional-for-everyone-not-just-kids/5317788",
+      "source": "The Register",
+      "published": "2026-12-18T16:55:00+00:00",
       "score": 13.0
     },
     {
-      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
-      "summary": "Article URL: https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/ Comments URL: https://news.ycombinator.com/item?id=50936494 Points: 155 # Comments: 16",
-      "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+      "title": "Ask HN: What is the point of LICENCE in AI age?",
+      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 19 # Comments: 16",
+      "url": "https://news.ycombinator.com/item?id=50954030",
       "source": "Hacker News",
-      "published": "2026-12-17T14:45:10+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
-      "summary": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
-      "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
-      "source": "The Register",
-      "published": "2026-12-17T11:43:00+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-17T03:28:01+00:00",
-      "score": 13.0
+      "published": "2026-12-18T16:59:32+00:00",
+      "score": 11.0
     }
   ]
 }
