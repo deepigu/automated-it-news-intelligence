@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T13:08:37.406116-05:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T12:39:10.610253-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
+    {
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "source": "Ars Technica",
+      "published": "2026-12-18T20:48:59+00:00",
+      "score": 17.0
+    },
     {
       "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
       "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
       "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
       "source": "The Register",
       "published": "2026-12-18T14:27:00+00:00",
-      "score": 20.0
+      "score": 17.0
     },
     {
-      "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
-      "summary": "SPONSORED EXPLAINER: More threats, unified protection",
-      "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
-      "source": "The Register",
-      "published": "2026-12-18T00:01:00+00:00",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "summary": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner Comments URL: https://news.ycombinator.com/item?id=50967147 Points: 8 # Comments: 1",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "Hacker News",
+      "published": "2026-12-19T16:58:16+00:00",
       "score": 15.0
     },
     {
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "source": "Ars Technica",
-      "published": "2026-12-17T19:18:22+00:00",
-      "score": 15.0
-    },
-    {
-      "title": "EFF asks Google to make AI Overviews optional for everyone, not just kids",
-      "summary": "Oh, so schoolchildren will get an off switch, but what about the rest of us?",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/eff-asks-google-to-make-ai-overviews-optional-for-everyone-not-just-kids/5317788",
-      "source": "The Register",
-      "published": "2026-12-18T16:55:00+00:00",
+      "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+      "summary": "Article URL: https://m.slashdot.org/story/459730 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 55 # Comments: 35",
+      "url": "https://m.slashdot.org/story/459730",
+      "source": "Hacker News",
+      "published": "2026-12-19T15:15:45+00:00",
       "score": 13.0
     },
     {
-      "title": "Ask HN: What is the point of LICENCE in AI age?",
-      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 19 # Comments: 16",
-      "url": "https://news.ycombinator.com/item?id=50954030",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 376 # Comments: 227",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
       "source": "Hacker News",
-      "published": "2026-12-18T16:59:32+00:00",
-      "score": 11.0
+      "published": "2026-12-19T01:31:44+00:00",
+      "score": 13.0
     }
   ]
 }
