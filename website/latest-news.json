@@ -1,17 +1,9 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T12:39:10.610253-05:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T12:47:59.138593-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
-    {
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "source": "Ars Technica",
-      "published": "2026-12-18T20:48:59+00:00",
-      "score": 17.0
-    },
     {
       "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
       "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
@@ -21,27 +13,35 @@
       "score": 17.0
     },
     {
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "summary": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner Comments URL: https://news.ycombinator.com/item?id=50967147 Points: 8 # Comments: 1",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick.",
+      "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News",
-      "published": "2026-12-19T16:58:16+00:00",
-      "score": 15.0
+      "published": "2026-12-19T18:29:30+00:00",
+      "score": 14.0
     },
     {
-      "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
-      "summary": "Article URL: https://m.slashdot.org/story/459730 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 55 # Comments: 35",
-      "url": "https://m.slashdot.org/story/459730",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "source": "Ars Technica",
+      "published": "2026-12-18T20:48:59+00:00",
+      "score": 14.0
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 418 # Comments: 110",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
       "source": "Hacker News",
-      "published": "2026-12-19T15:15:45+00:00",
+      "published": "2026-12-20T07:48:49+00:00",
       "score": 13.0
     },
     {
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 376 # Comments: 227",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "title": "Don't pay Claude API rates",
+      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 932 # Comments: 416",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "Hacker News",
-      "published": "2026-12-19T01:31:44+00:00",
+      "published": "2026-12-19T22:47:07+00:00",
       "score": 13.0
     }
   ]
