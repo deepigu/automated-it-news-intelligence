@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T12:47:59.138593-05:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T16:41:01.308743-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
@@ -10,15 +10,23 @@
       "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
       "source": "The Register",
       "published": "2026-12-18T14:27:00+00:00",
-      "score": 17.0
+      "score": 15.0
     },
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick.",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "source": "Hacker News",
-      "published": "2026-12-19T18:29:30+00:00",
-      "score": 14.0
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-21T20:46:23+00:00",
+      "score": 13.0
+    },
+    {
+      "title": "Eurostar passengers taken for a ride in pre-Christmas data breach",
+      "summary": "Rail operator warns customer and booking details may have been exposed in third-party software compromise",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
+      "source": "The Register",
+      "published": "2026-12-21T12:32:00+00:00",
+      "score": 12.0
     },
     {
       "title": "State Department takes systems offline amid cybersecurity investigation",
@@ -26,23 +34,15 @@
       "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
       "source": "Ars Technica",
       "published": "2026-12-18T20:48:59+00:00",
-      "score": 14.0
+      "score": 12.0
     },
     {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 418 # Comments: 110",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "source": "Hacker News",
-      "published": "2026-12-20T07:48:49+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "Don't pay Claude API rates",
-      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 932 # Comments: 416",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "Hacker News",
-      "published": "2026-12-19T22:47:07+00:00",
-      "score": 13.0
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "source": "Ars Technica",
+      "published": "2026-12-21T12:00:51+00:00",
+      "score": 11.0
     }
   ]
 }
