@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T16:41:01.308743-05:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T14:55:50.839527-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
+      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
       "source": "The Register",
-      "published": "2026-12-18T14:27:00+00:00",
+      "published": "2026-12-22T11:26:00+00:00",
+      "score": 19.0
+    },
+    {
+      "title": "Italy probes Google and Microsoft over moving subscription goalposts",
+      "summary": "Watchdog wonders whether punters are getting the AI and gaming goodies they paid for",
+      "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
+      "source": "The Register",
+      "published": "2026-12-22T14:16:13+00:00",
       "score": 15.0
     },
     {
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-21T20:46:23+00:00",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "summary": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage. If you've cancelled Claude for yourself, are you planning to try this out, too? Comments URL: https://news.ycombinator.com/item?id=51010756 Points: 218 # Comments: 177",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "source": "Hacker News",
+      "published": "2026-12-22T18:13:58+00:00",
+      "score": 14.0
+    },
+    {
+      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+      "summary": "Now capable of booting as PID 1 and initializing the system! https://github.com/lone-lang/lone/blob/master/documentation/... https://github.com/lone-lang/lone/blob/master/examples/init.... https://github.com/lone-lang/lone/blob/master/examples/boot.... Three years ago: https://news.ycombinator.com/item?id=38170766 Comments URL: https://news.ycombinator.com/item?id=51011417 Points: 8 # Comments: 2",
+      "url": "https://github.com/lone-lang/lone",
+      "source": "Hacker News",
+      "published": "2026-12-22T18:58:47+00:00",
       "score": 13.0
     },
     {
-      "title": "Eurostar passengers taken for a ride in pre-Christmas data breach",
-      "summary": "Rail operator warns customer and booking details may have been exposed in third-party software compromise",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
-      "source": "The Register",
-      "published": "2026-12-21T12:32:00+00:00",
-      "score": 12.0
-    },
-    {
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "source": "Ars Technica",
-      "published": "2026-12-18T20:48:59+00:00",
-      "score": 12.0
-    },
-    {
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "source": "Ars Technica",
-      "published": "2026-12-21T12:00:51+00:00",
-      "score": 11.0
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "summary": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit Comments URL: https://news.ycombinator.com/item?id=51010508 Points: 197 # Comments: 72",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "source": "Hacker News",
+      "published": "2026-12-22T17:56:45+00:00",
+      "score": 13.0
     }
   ]
 }
