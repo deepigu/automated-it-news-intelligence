@@ -1,16 +1,32 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:55:50.839527-05:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T14:36:46.768714-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
+    {
+      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+      "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 31 # Comments: 17",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "source": "Hacker News",
+      "published": "2026-12-23T18:20:05+00:00",
+      "score": 17.0
+    },
     {
       "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
       "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
       "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
       "source": "The Register",
       "published": "2026-12-22T11:26:00+00:00",
-      "score": 19.0
+      "score": 16.0
+    },
+    {
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "summary": "The privilege escalation flaw dates back to December 2018.",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "source": "Ars Technica",
+      "published": "2026-12-22T20:30:45+00:00",
+      "score": 13.0
     },
     {
       "title": "Italy probes Google and Microsoft over moving subscription goalposts",
@@ -18,31 +34,15 @@
       "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
       "source": "The Register",
       "published": "2026-12-22T14:16:13+00:00",
-      "score": 15.0
+      "score": 12.0
     },
     {
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage. If you've cancelled Claude for yourself, are you planning to try this out, too? Comments URL: https://news.ycombinator.com/item?id=51010756 Points: 218 # Comments: 177",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "source": "Hacker News",
-      "published": "2026-12-22T18:13:58+00:00",
-      "score": 14.0
-    },
-    {
-      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
-      "summary": "Now capable of booting as PID 1 and initializing the system! https://github.com/lone-lang/lone/blob/master/documentation/... https://github.com/lone-lang/lone/blob/master/examples/init.... https://github.com/lone-lang/lone/blob/master/examples/boot.... Three years ago: https://news.ycombinator.com/item?id=38170766 Comments URL: https://news.ycombinator.com/item?id=51011417 Points: 8 # Comments: 2",
-      "url": "https://github.com/lone-lang/lone",
-      "source": "Hacker News",
-      "published": "2026-12-22T18:58:47+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "summary": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit Comments URL: https://news.ycombinator.com/item?id=51010508 Points: 197 # Comments: 72",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "source": "Hacker News",
-      "published": "2026-12-22T17:56:45+00:00",
-      "score": 13.0
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "source": "Ars Technica",
+      "published": "2026-12-23T15:30:14+00:00",
+      "score": 10.0
     }
   ]
 }
