@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T14:36:46.768714-05:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T14:32:32.157501-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
-      "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 31 # Comments: 17",
-      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "title": "The App Store and the end of software scarcity",
+      "summary": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 30 # Comments: 13",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
       "source": "Hacker News",
-      "published": "2026-12-23T18:20:05+00:00",
-      "score": 17.0
+      "published": "2026-12-24T17:56:56+00:00",
+      "score": 11.0
     },
     {
-      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-      "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
-      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-      "source": "The Register",
-      "published": "2026-12-22T11:26:00+00:00",
-      "score": 16.0
-    },
-    {
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "summary": "The privilege escalation flaw dates back to December 2018.",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "source": "Ars Technica",
-      "published": "2026-12-22T20:30:45+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "Italy probes Google and Microsoft over moving subscription goalposts",
-      "summary": "Watchdog wonders whether punters are getting the AI and gaming goodies they paid for",
-      "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
-      "source": "The Register",
-      "published": "2026-12-22T14:16:13+00:00",
-      "score": 12.0
-    },
-    {
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "source": "Ars Technica",
-      "published": "2026-12-23T15:30:14+00:00",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-21T20:46:23+00:00",
       "score": 10.0
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 912 # Comments: 550",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "published": "2026-12-24T11:33:09+00:00",
+      "score": 9.0
+    },
+    {
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "summary": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to work on, and I'm learning a bit more about Taipei (where I live now). One guy collected 32 cards while visiting Tokyo. He told me he loved it because it let him see the unusual parts of the city more than the mainstream stuffs, and sometimes ther",
+      "url": "https://wikimile.com/",
+      "source": "Hacker News",
+      "published": "2026-12-24T07:51:17+00:00",
+      "score": 7.0
+    },
+    {
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 492 # Comments: 177",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "source": "Hacker News",
+      "published": "2026-12-23T23:51:07+00:00",
+      "score": 7.0
     }
   ]
 }
