@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T14:20:01.333469-05:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T13:07:39.399615-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
     {
-      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
-      "summary": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 7 # Comments: 0",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "title": "Global Blackboard service outage due to security incident",
+      "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 49 # Comments: 12",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
       "source": "Hacker News",
-      "published": "2026-12-25T17:35:19+00:00",
-      "score": 17.0
-    },
-    {
-      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-      "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
-      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-      "source": "The Register",
-      "published": "2026-12-22T11:26:00+00:00",
-      "score": 14.0
-    },
-    {
-      "title": "Is Your API Latin or Mandarin?",
-      "summary": "Article URL: https://truelathe.com/blog/is-your-API-Latin-or-Mandarin Comments URL: https://news.ycombinator.com/item?id=51051982 Points: 19 # Comments: 2",
-      "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
-      "source": "Hacker News",
-      "published": "2026-12-25T17:56:10+00:00",
+      "published": "2026-12-26T16:09:16+00:00",
       "score": 13.0
     },
     {
-      "title": "Italy probes Google and Microsoft over moving subscription goalposts",
-      "summary": "Watchdog wonders whether punters are getting the AI and gaming goodies they paid for",
-      "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
-      "source": "The Register",
-      "published": "2026-12-22T14:16:13+00:00",
-      "score": 10.0
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "summary": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 66 # Comments: 39",
+      "url": "https://status.gem.com",
+      "source": "Hacker News",
+      "published": "2026-12-26T14:28:07+00:00",
+      "score": 13.0
     },
     {
-      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-      "summary": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary. I created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my MacBook M1. It is macOS 26+ only, as I wanted an editor with a great native feel. Free and open source. Let me know what you think and if there's a feature you think is missing. Comments URL: https://news.y",
-      "url": "https://github.com/ErikHellman/kiri/",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 200 # Comments: 83",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
-      "published": "2026-12-25T17:15:56+00:00",
+      "published": "2026-12-26T16:19:19+00:00",
+      "score": 11.0
+    },
+    {
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "summary": "Article URL: https://twitter.com/Ansleysgarden/status/2135831753877016946 Comments URL: https://news.ycombinator.com/item?id=51060623 Points: 265 # Comments: 271",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "source": "Hacker News",
+      "published": "2026-12-26T13:05:59+00:00",
+      "score": 9.0
+    },
+    {
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-26T00:15:05+00:00",
       "score": 9.0
     }
   ]
