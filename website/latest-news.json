@@ -1,16 +1,40 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T18:24:03.095617-05:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T15:48:14.762141-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
+    {
+      "title": "Cybersecurity's Holiday from Hell",
+      "summary": "Article URL: https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout Comments URL: https://news.ycombinator.com/item?id=51107919 Points: 17 # Comments: 5",
+      "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
+      "source": "Hacker News",
+      "published": "2026-12-29T18:40:17+00:00",
+      "score": 19.0
+    },
+    {
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 9 # Comments: 4",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "source": "Hacker News",
+      "published": "2026-12-29T20:17:47+00:00",
+      "score": 17.0
+    },
+    {
+      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+      "summary": "How many ineligible services fit on the head of a pin?",
+      "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+      "source": "The Register",
+      "published": "2026-12-29T01:28:51+00:00",
+      "score": 15.0
+    },
     {
       "title": "Big scientific publisher down for five days due to cybersecurity incident",
       "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
       "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
       "source": "Ars Technica",
       "published": "2026-12-28T15:13:05+00:00",
-      "score": 17.0
+      "score": 14.0
     },
     {
       "title": "2026 was the year that AI changed security forever",
@@ -18,31 +42,7 @@
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
       "source": "Ars Technica",
       "published": "2026-12-28T13:00:38+00:00",
-      "score": 17.0
-    },
-    {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 435 # Comments: 204",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "source": "Hacker News",
-      "published": "2026-12-28T20:16:25+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-      "summary": "Article URL: https://github.com/Aligned-Institute/owasp-llm-procurement-checklist Comments URL: https://news.ycombinator.com/item?id=51093486 Points: 14 # Comments: 1",
-      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-      "source": "Hacker News",
-      "published": "2026-12-28T20:15:36+00:00",
-      "score": 9.0
-    },
-    {
-      "title": "Major breach of Ansible's official registry",
-      "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 391 # Comments: 88",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "source": "Hacker News",
-      "published": "2026-12-28T17:00:54+00:00",
-      "score": 9.0
+      "score": 14.0
     }
   ]
 }
