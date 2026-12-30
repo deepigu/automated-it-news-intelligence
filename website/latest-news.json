@@ -1,33 +1,9 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T15:48:14.762141-05:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T18:40:31.600380-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
-    {
-      "title": "Cybersecurity's Holiday from Hell",
-      "summary": "Article URL: https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout Comments URL: https://news.ycombinator.com/item?id=51107919 Points: 17 # Comments: 5",
-      "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
-      "source": "Hacker News",
-      "published": "2026-12-29T18:40:17+00:00",
-      "score": 19.0
-    },
-    {
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 9 # Comments: 4",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "source": "Hacker News",
-      "published": "2026-12-29T20:17:47+00:00",
-      "score": 17.0
-    },
-    {
-      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
-      "summary": "How many ineligible services fit on the head of a pin?",
-      "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
-      "source": "The Register",
-      "published": "2026-12-29T01:28:51+00:00",
-      "score": 15.0
-    },
     {
       "title": "Big scientific publisher down for five days due to cybersecurity incident",
       "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
@@ -43,6 +19,30 @@
       "source": "Ars Technica",
       "published": "2026-12-28T13:00:38+00:00",
       "score": 14.0
+    },
+    {
+      "title": "Ask HN: Which Linux distros are your favs?",
+      "summary": "Personally, I've only used cachyos and linux mint, but both of them have been very useful to me. I'm planning to try Arch too, what ones would you guys recommend? Comments URL: https://news.ycombinator.com/item?id=51122670 Points: 58 # Comments: 111",
+      "url": "https://news.ycombinator.com/item?id=51122670",
+      "source": "Hacker News",
+      "published": "2026-12-30T19:03:14+00:00",
+      "score": 13.0
+    },
+    {
+      "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+      "summary": "Open source database community takes cues from PostgreSQL as it courts developers",
+      "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+      "source": "The Register",
+      "published": "2026-12-30T11:59:00+00:00",
+      "score": 13.0
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published": "2026-12-30T10:47:35+00:00",
+      "score": 13.0
     }
   ]
 }
