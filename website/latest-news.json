@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T18:40:31.600380-05:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:33:14.161686-05:00",
   "timezone": "America/Toronto",
   "total_articles": 5,
   "articles": [
+    {
+      "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+      "summary": "Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028",
+      "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+      "source": "The Register",
+      "published": "2026-12-31T09:15:00+00:00",
+      "score": 23.0
+    },
+    {
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 23 # Comments: 9",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "source": "Hacker News",
+      "published": "2026-12-31T19:27:22+00:00",
+      "score": 13.0
+    },
+    {
+      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "summary": "Sorry, security teams: You've got a lot of work to do",
+      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+      "source": "The Register",
+      "published": "2026-12-31T17:17:01+00:00",
+      "score": 13.0
+    },
+    {
+      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+      "summary": "How many ineligible services fit on the head of a pin?",
+      "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+      "source": "The Register",
+      "published": "2026-12-29T01:28:51+00:00",
+      "score": 12.0
+    },
     {
       "title": "Big scientific publisher down for five days due to cybersecurity incident",
       "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
       "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
       "source": "Ars Technica",
       "published": "2026-12-28T15:13:05+00:00",
-      "score": 14.0
-    },
-    {
-      "title": "2026 was the year that AI changed security forever",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source": "Ars Technica",
-      "published": "2026-12-28T13:00:38+00:00",
-      "score": 14.0
-    },
-    {
-      "title": "Ask HN: Which Linux distros are your favs?",
-      "summary": "Personally, I've only used cachyos and linux mint, but both of them have been very useful to me. I'm planning to try Arch too, what ones would you guys recommend? Comments URL: https://news.ycombinator.com/item?id=51122670 Points: 58 # Comments: 111",
-      "url": "https://news.ycombinator.com/item?id=51122670",
-      "source": "Hacker News",
-      "published": "2026-12-30T19:03:14+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
-      "summary": "Open source database community takes cues from PostgreSQL as it courts developers",
-      "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
-      "source": "The Register",
-      "published": "2026-12-30T11:59:00+00:00",
-      "score": 13.0
-    },
-    {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published": "2026-12-30T10:47:35+00:00",
-      "score": 13.0
+      "score": 12.0
     }
   ]
 }
